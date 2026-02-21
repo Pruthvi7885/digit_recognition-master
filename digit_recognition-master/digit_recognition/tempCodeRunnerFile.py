@@ -1,0 +1,1 @@
+model = load_model('digit_recognition-master/digit_recognition/models/emnist_letters_CNN.h5')
